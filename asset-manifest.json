@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/AI-Personalized-Learning-Path-Generator/static/css/main.339f665f.css",
+    "main.js": "/AI-Personalized-Learning-Path-Generator/static/js/main.7ed3d75a.js",
+    "static/js/453.965d76da.chunk.js": "/AI-Personalized-Learning-Path-Generator/static/js/453.965d76da.chunk.js",
+    "index.html": "/AI-Personalized-Learning-Path-Generator/index.html",
+    "main.339f665f.css.map": "/AI-Personalized-Learning-Path-Generator/static/css/main.339f665f.css.map",
+    "main.7ed3d75a.js.map": "/AI-Personalized-Learning-Path-Generator/static/js/main.7ed3d75a.js.map",
+    "453.965d76da.chunk.js.map": "/AI-Personalized-Learning-Path-Generator/static/js/453.965d76da.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.339f665f.css",
+    "static/js/main.7ed3d75a.js"
+  ]
+}
